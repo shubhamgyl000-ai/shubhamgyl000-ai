@@ -108,6 +108,7 @@ A menswear e-commerce website project focused on product presentation and the on
 ## 🤝 Connect
 
 - GitHub: [@shubhamgyl000-ai](https://github.com/shubhamgyl000-ai)
+- YouTube: [@shubhambhai83](https://www.youtube.com/@shubhambhai83)
 - Projects: [Browse all repositories](https://github.com/shubhamgyl000-ai?tab=repositories)
 
 <div align="center">
