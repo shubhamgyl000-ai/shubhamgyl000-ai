@@ -110,6 +110,7 @@ A menswear e-commerce website project focused on product presentation and the on
 - GitHub: [@shubhamgyl000-ai](https://github.com/shubhamgyl000-ai)
 - YouTube: [@shubhambhai83](https://www.youtube.com/@shubhambhai83)
 - Facebook: [Shubham's Facebook Profile](https://www.facebook.com/profile.php?id=61576857021275)
+- Instagram: [@enjoywithshubham](https://www.instagram.com/enjoywithshubham/)
 - Projects: [Browse all repositories](https://github.com/shubhamgyl000-ai?tab=repositories)
 
 <div align="center">
