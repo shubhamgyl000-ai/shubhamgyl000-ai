@@ -5,10 +5,8 @@
 
 **AI & Data Science Student | Python Developer | Full-Stack Developer | IoT Enthusiast**
 
-[![GitHub](https://img.shields.io/badge/GitHub- shubhamgyl000--ai-181717?style=for-the-badge&logo=github)](https://github.com/shubhamgyl000-ai)
 [![Repositories](https://img.shields.io/badge/Explore-Projects-0A66C2?style=for-the-badge&logo=github)](https://github.com/shubhamgyl000-ai?tab=repositories)
 
-[![YouTube](https://img.shields.io/badge/YouTube- shubhambhai83-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shubhambhai83)
 [![Facebook](https://img.shields.io/badge/Facebook-My%20Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61576857021275)
 [![Instagram](https://img.shields.io/badge/Instagram-enjoywithshubham-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/enjoywithshubham/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shubham_Goyal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-goyal-1b2644378/)
